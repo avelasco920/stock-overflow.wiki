@@ -19,11 +19,6 @@
         name: "Alphabet",
         symbol: "GOOG",
         market_price: 1018.90,
-        ceo: "Larry Page",
-        founding_year: 2015,
-        employees: 70,000+,
-        hq_location: "Mountain View, CA",
-        biography: "Alphabet Inc. is an American multinational conglomerate created in a corporate restructuring of Google on October 2, 2015. It is now the parent company of Google and several former Google subsidiaries. ",
         current_user_watching: true,
       },
       513: {  
@@ -31,11 +26,6 @@
         name: "Facebook",
         symbol: "FB",
         market_price: 178.85,
-        ceo: "Mark Zuckerberg",
-        founding_year: 2004,
-        employees: 15,000+,
-        hq_location: "Menlo Park, CA",
-        biography: "Facebook is an American for-profit corporation and an online social media and social networking service based in Menlo Park, California.",
         current_user_watching: true,
       },
     },
@@ -60,7 +50,8 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    company: 16,
   },
   errors: {
     login: ["Incorrect username/password combination."],
