@@ -1,6 +1,6 @@
 Welcome to the StockOverflow wiki!
 
-#StockOverflow Proposal
+# StockOverflow Proposal
 
 + [MVP List](https://github.com/avelasco920/StockOverflow/wiki/mvp-list)
 + [Schema](https://github.com/avelasco920/StockOverflow/wiki/mvp-list)
