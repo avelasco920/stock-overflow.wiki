@@ -13,13 +13,14 @@
             * `AccountPage`
         * `Footer`
 
-## `SessionFormContainer` + `SessionForm`
-* Route: /#/login
-* State: errors.login
+## Session and User Forms:
+* `SessionFormContainer` + `SessionForm`
+    * Route: /#/login
+    * State: errors.login
 
-## `UserFormContainer` + `UserForm`
-* Route: /#/signup
-* State: errors.signup
+* `UserFormContainer` + `UserForm`
+    * Route: /#/signup
+    * State: errors.signup
 
 ## NavBar
 * `NavBar`
