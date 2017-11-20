@@ -5,7 +5,7 @@
 | `id` | integer | not null, primary key |
 | `username` | string | not null, indexed |
 | `email` | string | not null |
-| `contact_number` | integer |  |
+| `contact_number` | string |  |
 | `stocks_value` | integer | not null |
 | `cash_value` | integer | not null |
 | `portfolio_value` | integer | not null |
@@ -16,6 +16,7 @@
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
 | `symbol` | string | not null, indexed |
+| `market_price` | integer | not null |
 | `biography` | text |  |
 | `ceo` | string |  |
 | `founding_year` | integer |  |
