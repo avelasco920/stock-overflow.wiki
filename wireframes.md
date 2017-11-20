@@ -1,0 +1,13 @@
+## SessionForm
+![session form](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes.jpg)
+## UsersForm
+![users form](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes2.jpg)
+## HomePage
+![home page](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes3.jpg)
+## CompanyPage
+![company page](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes4.jpg)
+![trade shares](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes5.jpg)
+![review purchase](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes6.jpg)
+![account page](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes7.jpg)
+![search bar](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes9.jpg)
+![tag page](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes10.jpg)
