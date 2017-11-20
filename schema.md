@@ -9,6 +9,7 @@
 | `stocks_value` | integer | not null |
 | `cash_value` | integer | not null |
 | `portfolio_value` | integer | not null |
+| `image_url` | string |  |
 
 ## `company`
 | **column name** | **data type** | **details** |
@@ -27,9 +28,9 @@
 | **column name** | **data type** | **details** |
 |:-----------:|-----------|:-------:|
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null |
+| `user_id` | integer | not null, indexed |
 | `company_id` | integer | not null, indexed |
-| `num_shares` | integer | not null, indexed |
+| `num_shares` | integer | not null |
 
 ## `watchlist`
 | **column name** | **data type** | **details** |
