@@ -57,6 +57,6 @@
 * `PortfolioContainer` + `Portfolio`
     * Components:
         * `Chart`
-    * State: 
+    * State: `session`
 * `AccountFormContainer` + `AccountForm`
-    * State:
+    * State: `session`
