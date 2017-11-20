@@ -7,16 +7,16 @@
 * GET /api/users/:id - returns user information
 * POST /api/users - sign up
 
-### session
+### `session`
 * POST /api/session - log in
 * DELET /api/session - log out
 
-### companies
+### `companies`
 *  GET /api/companies/:id - returns company
 
 ## Frontend Routes
-* login
-* signup
-* home - stock feed
-* companies/:id - company profile
-* account - account profile
+* `/login`
+* `/signup`
+* `/home` - stock feed
+* `/companies/:id` - company profile
+* `/account` - account profile
