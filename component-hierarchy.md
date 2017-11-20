@@ -34,7 +34,6 @@
             * State: 
         * `NewsIndexContainer` + `NewsIndex`
             * `NewsIndexItem`
-
 * `SideBar`
     * Components:
         * `StockIndexContainer` + `StockIndex`
@@ -45,4 +44,18 @@
 ## CompanyPage
 * `MainContent`
     * Components:
+        * `ChartContainer` + `Chart`
+            * State: 
+        * `AboutCompanyContainer` + `AboutCompany`
+            * State:
 * `SideBar`
+    * `TradeForm` + `TradeFormContainer`
+        * State:
+
+## AccountPage
+* `PortfolioContainer` + `Portfolio`
+    * Components:
+        * `Chart`
+    * State: 
+* `AccountFormContainer` + `AccountForm`
+    * State:
