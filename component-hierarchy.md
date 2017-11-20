@@ -14,17 +14,35 @@
         * `Footer`
 
 ## `SessionFormContainer` + `SessionForm`
-    * Route: /#/login
-    * State: errors.login
+* Route: /#/login
+* State: errors.login
 
 ## `UserFormContainer` + `UserForm`
-    * Route: /#/signup
-    * State: errors.signup
+* Route: /#/signup
+* State: errors.signup
 
 ## NavBar
 * `NavBar`
     * Components: 
         * `SearchBarContainer` + `SearchBar`
-    * State: session
+    * State: `session`
 
 ## HomePage
+* `MainContent`
+    * Components:
+        * `Chart` + `ChartContainer`
+            * State: 
+        * `NewsIndexContainer` + `NewsIndex`
+            * `NewsIndexItem`
+
+* `SideBar`
+    * Components:
+        * `StockIndexContainer` + `StockIndex`
+            * State: 
+        * `WatchListContainer` + `WatchList`
+            * State: `watchedCompanies`
+
+## CompanyPage
+* `MainContent`
+    * Components:
+* `SideBar`
