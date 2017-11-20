@@ -1,18 +1,18 @@
 # Routes
 ## HTML 
-* GET / StaticPagesController#root
+* `GET /` `StaticPagesController#root`
 
 ## API Endpoints
 ### `users`
-* GET /api/users/:id - returns user information
-* POST /api/users - sign up
+* `GET /api/users/:id` - returns user information
+* `POST /api/users` - sign up
 
 ### `session`
-* POST /api/session - log in
-* DELET /api/session - log out
+* `POST /api/session` - log in
+* `DELET /api/session` - log out
 
 ### `companies`
-*  GET /api/companies/:id - returns company
+*  `GET /api/companies/:id` - returns company
 
 ## Frontend Routes
 * `/login`
