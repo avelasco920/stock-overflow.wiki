@@ -8,6 +8,9 @@
 ![company page](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes4.jpg)
 ![trade shares](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes5.jpg)
 ![review purchase](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes6.jpg)
+## AccountPage
 ![account page](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes7.jpg)
-![search bar](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes9.jpg)
-![tag page](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes10.jpg)
+## SearchBar
+![search bar](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes8.jpg)
+## TagPage
+![tag page](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes9.jpg)
