@@ -14,7 +14,7 @@ This list represents the features that StockOverflow, a Robinhood clone, offers 
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 5. Shares
-* Users can buy and sell stocks, which would affect their portfolio balance.
+* Users can buy and sell shares of companies, which would have an affect on their portfolio balance shown in their account profile page.
 
 ### 6. Data Visualization
 
