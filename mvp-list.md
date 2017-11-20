@@ -9,24 +9,21 @@ This list represents the features that StockOverflow, a Robinhood clone, offers 
 
 ### 4. Companies
 
-* Users can view company pages. These pages include market price per share pulled from an API request. Users can buy and sell stocks, which would affect their portfolio balance. Users can also follow companies and add them to their watchlist. 
+* Users can view company pages. These pages include market price per share pulled from an API request. Users can also follow companies and add them to their watchlist.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 5. Data Visualization
+### 5. Shares
+* Users can buy and sell stocks, which would affect their portfolio balance.
+
+### 6. Data Visualization
 
 * Graphs are generated from data pulled from API requests. 
 * Graph to visually communicate user's invested balance. 
 * Second use would be to show company price change within a certain time range.
-### 6. Account Profile
+### 7. Account Profile
 
 * Users have a private dashboard of their portfolio. This includes the amount they've invested in shares, withdrawable cash, and buying power.
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
-### 7. Search Companies/Stocks
-
-* Users search for companies either by their ticker symbol or company name using an API request from online resources.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
