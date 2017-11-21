@@ -16,11 +16,10 @@ This list represents the features that StockOverflow, a Robinhood clone, offers 
 ### 5. Shares
 * Users can buy and sell shares of companies, which would have an affect on their portfolio balance shown in their account profile page.
 
-### 6. Data Visualization
+### 6. News
 
-* Graphs are generated from data pulled from API requests. 
-* Graph to visually communicate user's invested balance. 
-* Second use would be to show company price change within a certain time range.
+* User has ability to save articles.
+* News links to external original news source.
 ### 7. Account Profile
 
 * Users have a private dashboard of their portfolio. This includes the amount they've invested in shares, withdrawable cash, and buying power.
