@@ -48,4 +48,4 @@
 | `body` | text | not null |
 | `publish_date` | datetime | not null |
 | `img_url` | string | not null |
-| `url_source` | string | not null |
+| `source` | string | not null |
