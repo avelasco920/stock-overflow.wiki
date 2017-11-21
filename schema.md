@@ -1,5 +1,5 @@
 # Database Schema
-## `users`
+## `Users`
 | **column name** | **data type** | **details** |
 |:-----------:|-----------|:-------:|
 | `id` | integer | not null, primary key |
@@ -11,20 +11,20 @@
 | `portfolio_value` | integer | not null |
 | `image_url` | string |  |
 
-## `company`
+## `Company`
 | **column name** | **data type** | **details** |
 |:-----------:|-----------|:-------:|
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
 | `symbol` | string | not null, indexed |
 | `market_price` | integer | not null |
-| `biography` | text |  |
-| `ceo` | string |  |
-| `founding_year` | integer |  |
-| `employees` | integer |  |
-| `hq_location` | string |  |
+| `biography` | text | not null |
+| `ceo` | string | not null |
+| `founding_year` | integer | not null |
+| `employees` | integer | not null |
+| `hq_location` | string | not null |
 
-## `shares`
+## `Shares`
 | **column name** | **data type** | **details** |
 |:-----------:|-----------|:-------:|
 | `id` | integer | not null, primary key |
@@ -32,9 +32,20 @@
 | `company_id` | integer | not null, indexed |
 | `num_shares` | integer | not null |
 
-## `watchlist`
+## `Watchlist`
 | **column name** | **data type** | **details** |
 |:-----------:|-----------|:-------:|
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed |
 | `company_id` | integer | not null, indexed |
+
+## `NewsArticle`
+| **column name** | **data type** | **details** |
+|:-----------:|-----------|:-------:|
+| `id` | integer | not null, primary key |
+| `publisher` | string | not null, indexed |
+| `title` | string | not null |
+| `body` | text | not null |
+| `publish_date` | datetime | not null |
+| `img_url` | string | not null |
+| `url_source` | string | not null |
