@@ -1,5 +1,5 @@
 # Database Schema
-## `Users`
+## `User`
 | **column name** | **data type** | **details** |
 |:-----------:|-----------|:-------:|
 | `id` | integer | not null, primary key |
@@ -22,7 +22,7 @@
 | `ceo` | string | not null |
 | `founding_year` | integer | not null |
 | `employees` | integer | not null |
-| `hq_location` | string | not null |
+| `location` | string | not null |
 
 ## `Shares`
 | **column name** | **data type** | **details** |
