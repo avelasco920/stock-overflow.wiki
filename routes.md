@@ -22,8 +22,6 @@
 * `DELETE /api/shares/:id` - user wants to sell all shares of a specific company
 
 ### `watchlistitems`
-// follow company
-// unfollow company
 * `GET /api/watchlistitems` - returns list of all items on watchlist
 * `POST /api/watchlistitems` - user adds company to watchlist
 * `DELETE /api/watchlistitems/:id` - user removes company from watchlist
