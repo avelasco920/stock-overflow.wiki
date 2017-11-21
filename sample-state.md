@@ -19,6 +19,7 @@
         name: "Alphabet",
         symbol: "GOOG",
         market_price: 1018.90,
+        num_shares_owned: 18,
         current_user_watching: true,
       },
       513: {  
@@ -26,6 +27,7 @@
         name: "Facebook",
         symbol: "FB",
         market_price: 178.85,
+        num_shares_owned: 30,
         current_user_watching: true,
       },
     },
@@ -60,9 +62,7 @@
   },
   session: {
     currentUser: {
-      id: 57,
-      username: "angel_investor",
-      img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg",
+      id: 57
     }
   }
 }
