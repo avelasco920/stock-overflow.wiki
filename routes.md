@@ -14,12 +14,12 @@
 ### `companies`
 *  `GET /api/companies/:id` - returns company
 
-### `shares`
+### `stocks`
 * `GET /api/users/:id/shares` - returns all shares current user owns
-* `POST /api/shares` - user buys shares in a company they currently do not own any shares in
-* `GET /api/shares/:id` - returns current user's ownership information of a company (company name and quantity of shares)
-* `PATCH /api/shares/:id` -  user updates quantity of shares they own of a specific company (buys or sells, but does not sell all shares)
-* `DELETE /api/shares/:id` - user wants to sell all shares of a specific company
+* `POST /api/stocks` - user buys shares in a company they currently do not own any shares in
+* `GET /api/stocks/:id` - gets stock information (shows company object and number of shares)
+* `PATCH /api/stocks/:id` - user updates quantity of shares they own of a specific company (buys or sells, but does not sell all shares)
+* `DELETE /api/stocks/:id` - user wants to sell all shares of a specific company
 
 ### `watchlistitems`
 * `GET /api/watchlistitems` - returns list of all items on watchlist
