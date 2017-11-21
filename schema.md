@@ -9,7 +9,7 @@
 | `stocks_value` | integer | not null |
 | `cash_value` | integer | not null |
 | `portfolio_value` | integer | not null |
-| `image_url` | string |  |
+| `img_url` | string |  |
 
 ## `Company`
 | **column name** | **data type** | **details** |
