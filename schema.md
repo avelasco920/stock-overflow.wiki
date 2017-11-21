@@ -24,7 +24,7 @@
 | `employees` | integer | not null |
 | `location` | string | not null |
 
-## `Shares`
+## `Stock`
 | **column name** | **data type** | **details** |
 |:-----------:|-----------|:-------:|
 | `id` | integer | not null, primary key |
