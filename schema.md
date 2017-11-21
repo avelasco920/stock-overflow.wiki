@@ -4,6 +4,8 @@
 |:-----------:|-----------|:-------:|
 | `id` | integer | not null, primary key |
 | `username` | string | not null, indexed |
+| `first_name` | string | not null |
+| `last_name` | string | not null |
 | `email` | string | not null |
 | `contact_number` | string |  |
 | `stocks_value` | integer | not null |
