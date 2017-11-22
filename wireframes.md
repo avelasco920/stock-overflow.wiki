@@ -1,6 +1,6 @@
-## SessionForm
+## LoginPage
 ![session form](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes.jpg)
-## UsersForm
+## SignupPage
 ![users form](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes2.jpg)
 ## HomePage
 ![home page](https://github.com/avelasco920/StockOverflow/blob/master/wireframes/Wireframes3.jpg)
