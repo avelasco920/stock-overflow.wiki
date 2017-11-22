@@ -12,7 +12,7 @@
         employees: 10,000+,
         hqLocation: "Cupertino, CA",
         biography: "Apple Inc. is an American multinational technology company headquartered in Cupertino, California that designs, develops, and sells consumer electronics, computer software, and online services.",
-        num_shares_owned: 10,
+        num_shares: 10,
         current_user_watching: true,
       },
       629: {  
@@ -20,7 +20,7 @@
         name: "Alphabet",
         symbol: "GOOG",
         marketPrice: 1018.90,
-        num_shares_owned: 18,
+        num_shares: 18,
         current_user_watching: true,
       },
       513: {  
@@ -28,7 +28,7 @@
         name: "Facebook",
         symbol: "FB",
         market_price: 178.85,
-        num_shares_owned: 30,
+        num_shares: 30,
         current_user_watching: true,
       },
     },
@@ -44,7 +44,7 @@
         stocks_value: 3164.62,
         cash_value: 281.25,
         portfolio_value: 3445.87,
-        shares_owned: { 
+        stocks: { 
           16: 10, 
           513: 30,
           629: 18, 
