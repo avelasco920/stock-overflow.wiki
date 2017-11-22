@@ -2,8 +2,8 @@
 
 ## Functional Component Hierarchy
 * `Root`
-    * `SessionForm`
-    * `UserForm`
+    * `LoginPage`
+    * `SignupPage`
     * `App`
         * `NavBar`
             * `SearchBar`
@@ -14,11 +14,14 @@
         * `Footer`
 
 ## Session and User Forms:
-* `SessionFormContainer` + `SessionForm`
+* `LoginPage`
+    * Components:
+        * `SessionFormContainer` + `SessionForm`
     * Route: /#/login
     * State: errors.login
-
-* `UserFormContainer` + `UserForm`
+* `LoginPage`
+    * Components:
+        * `UserFormContainer` + `UserForm`
     * Route: /#/signup
     * State: errors.signup
 
