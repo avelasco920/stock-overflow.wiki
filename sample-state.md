@@ -10,7 +10,7 @@
         ceo: "Tim Cook",
         founding_year: 1976,
         employees: 10,000+,
-        hqLocation: "Cupertino, CA",
+        location: "Cupertino, CA",
         biography: "Apple Inc. is an American multinational technology company headquartered in Cupertino, California that designs, develops, and sells consumer electronics, computer software, and online services.",
         num_shares: 10,
         current_user_watching: true,
