@@ -33,25 +33,23 @@
       },
     },
     user: {
-      57: {
-        id: 57,
-        username: "angel_investor",
-        first_name: "Angel",
-        last_name: "Velasco",
-        email: "angel_investor123@gmail.com",
-        contact_number: "415-555-5555",
-        img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg",
-        stocks_value: 3164.62,
-        cash_value: 281.25,
-        portfolio_value: 3445.87,
-        stocks: { 
-          16: 10, 
-          513: 30,
-          629: 18, 
-          828: 12
-        },
-        companies_watching: [16, 214, 417, 513, 629, 828, 1236, 1522, 2335]
-      }
+      id: 57,
+      username: "angel_investor",
+      first_name: "Angel",
+      last_name: "Velasco",
+      email: "angel_investor123@gmail.com",
+      contact_number: "415-555-5555",
+      img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg",
+      stocks_value: 3164.62,
+      cash_value: 281.25,
+      portfolio_value: 3445.87,
+      stocks: { 
+        16: 10, 
+        513: 30,
+        629: 18, 
+        828: 12
+      },
+      companies_watching: [16, 214, 417, 513, 629, 828, 1236, 1522, 2335]
     }
     newsArticles: {
       28: {
