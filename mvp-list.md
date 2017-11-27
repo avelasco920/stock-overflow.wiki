@@ -9,7 +9,7 @@ This list represents the features that StockOverflow, a Robinhood clone, offers 
 
 ### 4. Companies
 
-* Users can view company pages. These pages include market price per share pulled from an API request. Users can also follow companies and add them to their watchlist.
+* Users can view company pages. Users can also follow companies and add them to their watchlist.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
@@ -18,7 +18,6 @@ This list represents the features that StockOverflow, a Robinhood clone, offers 
 
 ### 6. News
 
-* User has ability to save articles.
 * News links to external original news source.
 ### 7. Account Profile
 
