@@ -1,5 +1,6 @@
 # Stocks Overflow
 
+
 # Stocks Overflow Proposal
 
 + [MVP List](https://github.com/avelasco920/StockOverflow/wiki/mvp-list)
