@@ -1,5 +1,12 @@
 # Stocks Overflow
 
+Stock Overflow is a web application where users can virtually trade shares of publicly owned companies. Users are initiated with a hypothetical amount they can play with. 
+
+The app was built using a combination of React/Redux on a Rails framework. 
+
+The core feature of the page is the ability to buy and sell shares.
+
+
 
 # Stocks Overflow Proposal
 
