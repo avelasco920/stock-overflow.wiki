@@ -1,4 +1,4 @@
-Welcome to the Stocks Overflow wiki!
+# Stocks Overflow
 
 # Stocks Overflow Proposal
 
