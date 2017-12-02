@@ -6,7 +6,7 @@ The app was built using a combination of React/Redux on a Rails framework.
 
 The core feature of the page is the ability to buy and sell shares.
 
-
+![Company Page](https://github.com/avelasco920/stocks-overflow/blob/master/wireframes/companypage.png?raw=true)
 
 # Stocks Overflow Proposal
 
