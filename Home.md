@@ -1,5 +1,8 @@
 # StockOverflow Proposal
 
+[Link to site](https://stocksoverflow.herokuapp.com/#/)
+[Link to ReadMe](https://github.com/avelasco920/stock-overflow)
+
 + [MVP List](https://github.com/avelasco920/StockOverflow/wiki/mvp-list)
 + [Schema](https://github.com/avelasco920/StockOverflow/wiki/schema)
 + [Routes](https://github.com/avelasco920/StockOverflow/wiki/routes)
