@@ -10,3 +10,5 @@
 + [Sample State](https://github.com/avelasco920/StockOverflow/wiki/sample-state)
 + [Component Hierarchy](https://github.com/avelasco920/StockOverflow/wiki/component-hierarchy)
 + [Wireframes](https://github.com/avelasco920/StockOverflow/wiki/wireframes)
+
+[![Dashboard](https://github.com/avelasco920/stock-overflow/blob/master/wireframes/Homepage.gif?raw=true)](https://stocksoverflow.herokuapp.com/#/)
